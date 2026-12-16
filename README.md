@@ -1,3 +1,17 @@
+Pasos para descargar 
+
+git clone https://github.com/gonzalo2277/biblioteca-fase2.git
+
+composer install
+
+cp .env.example .env
+
+php artisan key:generate
+
+php artisan migrate
+
+y añadir permisos 
+
 Creamos el proyecto de biblioteca en laraveles
 
 <img width="598" height="224" alt="image" src="https://github.com/user-attachments/assets/8b0f9be0-6bdb-4679-9ff6-369d676bfd72" />
